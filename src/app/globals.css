@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+/* ── All CSS Variables ── */
+:root {
+  --bg-page: #EEF0F8;
+  --sidebar-w: 220px;
+  --header-h: 60px;
+}
+
+/* ── Base ── */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-font-smoothing: antialiased; }
+
+body {
+  background: #EEF0F8;
+  color: #1E293B;
+  font-family: var(--font-inter), 'Inter', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* ── Card ── */
+.card {
+  background: #ffffff;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: box-shadow .18s ease;
+}
+.card:hover { box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+.card-bento {
+  background: #ffffff;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: box-shadow .18s ease;
+}
+.card-bento:hover { box-shadow: 0 4px 14px rgba(0,0,0,0.08); }
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width:5px; height:5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background:#CBD5E1; border-radius:9999px; }
+::-webkit-scrollbar-thumb:hover { background:#94A3B8; }
+
+/* ── Print ── */
+@media print {
+  .no-print { display:none!important; }
+  body { background:#fff; }
+}
